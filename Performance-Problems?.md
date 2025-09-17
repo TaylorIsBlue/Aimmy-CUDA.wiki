@@ -13,9 +13,6 @@ Heres what the docs of ONNXRuntime says:
 The DirectML execution provider requires a DirectX 12 capable device. Almost all commercially-available graphics cards released in the last several years support DirectX 12. Here are some examples of compatible hardware:
 
 NVIDIA Kepler (GTX 600 series) and above
-AMD GCN 1st Gen (Radeon HD 7000 series) and above
-Intel Haswell (4th-gen core) HD Integrated Graphics and above
-Qualcomm Adreno 600 and above
 ```
 ## Method 0
 ## **ENSURE YOU HAVE ALL CORRECT DLLS/DEPENDENCIES**
