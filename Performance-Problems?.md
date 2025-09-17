@@ -20,7 +20,7 @@ Qualcomm Adreno 600 and above
 ## Method 0
 ## **ENSURE YOU HAVE ALL CORRECT DLLS/DEPENDENCIES**
 
-IF YOUR ESP/AIMMY IS RUNNING AT 2FPS (basically) THEN IT IS MOST LIKELY USING THE CPU (Confirm by using DEBUG MODE and then loading a model)
+IF YOUR ESP/AIMMY IS RUNNING AT 2FPS (basically) THEN IT IS MOST LIKELY USING THE CPU (Confirm by using [DEBUG MODE](https://github.com/TaylorIsBlue/Aimmy-CUDA?tab=readme-ov-file#how-do-i-check-my-benchmarks) and then loading a model)
 
 IF it is using the CPU **YOU DO NOT HAVE THE DLL-INCLUDED!!**
 
