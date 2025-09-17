@@ -58,8 +58,11 @@ At the bottom of the main tab you can enable the "Show Detected Player" toggle a
 # Mouse Movement Methods
 - Mouse Event, most detected method of moving the mouse.
 - LG Hub([REQUIRES GHUB 2021 VERSION](https://download01.logi.com/web/ftp/pub/techsupport/gaming/lghub_installer_2021.3.5164.exe )), Less detected but big games tend to detect it.
+
 ╠═ LGHUB not working? GHUB needs to be open and on the 2021 version. Aimmy may also need to be ran as admin.
+
 ╠═ All available downloads are [Discord (join .gg/aimmy)](https://discord.com/channels/1172932293288013936/1175878097741037718/1204590929860763701), [cdn.cometrbx.xyz](https://cometrbx.xyz/files/download/lghub_installer_2021.3.5164.exe), [LG Direct](https://download01.logi.com/web/ftp/pub/techsupport/gaming/lghub_installer_2021.3.5164.exe)
+
 ╚ [File Hashes](https://pastebin.com/raw/YxHR2DjJ)
 - Razer Synapse(REQUIRES A RAZER DEVICE), Detection is unknown, is detected on Valorant.
 - DDXoft, Detection is unknown, is still detected on Valorant
