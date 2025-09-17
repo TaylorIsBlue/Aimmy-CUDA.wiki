@@ -1,1 +1,1 @@
-https://discord.gg/aimmy for help
+https://discord.gg/aimmy for more help (#community-support)
