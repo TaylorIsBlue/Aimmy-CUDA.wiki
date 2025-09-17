@@ -42,6 +42,8 @@ Run aimmy on high performance by doing the following:
 
 
 ## Watch this troubleshooting video for Nvidia GPUs:
-https://cdn.discordapp.com/attachments/1184276809517383740/1185173476303188028/Vid.mp4?ex=65aa5550&is=6597e050&hm=7ff5a02204e81326526912220921c6df0955aaa4282dd8c9479cd98a698d7168&
+
+https://github.com/user-attachments/assets/c64ee6f2-bdca-4153-b076-ea6819ae77eb
+
 
 (Credits to Zugg, an old member)
